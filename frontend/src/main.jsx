@@ -23,7 +23,7 @@ const router = createBrowserRouter([
     element: <Niveis/>,
   },
   {
-    path: "/trilha/brasil",
+    path: "/",
     element: <Trilha/>,
   },
 ],{

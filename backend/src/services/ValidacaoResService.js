@@ -67,6 +67,7 @@ export async function validarResposta(code, pais, numeroDesafio) {
       });
 
       const saidaAluno = stdout.trim();
+      console.log(saidaAluno);
 
       if(codigoSaida === 0 && saidaAluno === saidaEsperada){
             contador++;

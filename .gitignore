@@ -37,4 +37,8 @@ graphify-out
 
 .ENV
 referencias
+<<<<<<< Updated upstream
 .env
+=======
+metodologia.md
+>>>>>>> Stashed changes

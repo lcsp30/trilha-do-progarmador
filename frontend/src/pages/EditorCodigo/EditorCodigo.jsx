@@ -104,7 +104,7 @@ function EditorCodigo() {
   function fecharFeedback() {
     if (feedback !== "validando") {
       if(feedback === "sucesso"){
-        nav("/trilha/brasil");
+        nav("/");
       }
       setFeedback(null);
     }
@@ -124,7 +124,7 @@ function EditorCodigo() {
 
   return (
     <div className={estilo.divPrincipal}>
-      <Navbar voltarPara="/trilha/brasil" />
+      <Navbar voltarPara="/" />
 
       {/* CONTEÚDO */}
       <div className={estilo.contentWrapper}>
