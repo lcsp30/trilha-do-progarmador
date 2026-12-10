@@ -13,7 +13,7 @@ export class ErroDeTraducao extends Error {
 
 const INICIO_IDENTIFICADOR = /[A-Za-zÀ-ÖØ-öø-ÿ_$]/;
 const PARTE_IDENTIFICADOR = /[A-Za-zÀ-ÖØ-öø-ÿ0-9_$]/;
-const IDENTIFICADOR_COMPLETO = /[A-Za-zÀ-ÖØ-öø-ÿ0-9_$."']/;
+const IDENTIFICADOR_COMPLETO = /^[^;,\n\r]$/;
 
 async function traduzir(code, entradas = []) {
   let i = 0;
@@ -265,6 +265,9 @@ async function traduzir(code, entradas = []) {
           break;
         case "leia": {
           let variavel = "";
+          while (/ /.test(code[i])) {
+                    i++;
+                    }
           if (code[i] === "(") {
             i++;
             while (PARTE_IDENTIFICADOR.test(code[i])) {
